@@ -122,6 +122,15 @@ python agent.py "Explain the use of LangGraph"
 
 ---
 
+## Sample Outputs
+
+SERPER search:
+<img width="1254" height="924" alt="image" src="https://github.com/user-attachments/assets/5e304268-5cfc-41e9-9e1a-cf8ac78680bd" />
+<img width="1232" height="497" alt="image" src="https://github.com/user-attachments/assets/72e2d83d-f92e-4d90-a6cd-985c215f8366" />
+
+Similarity search and retrieval:
+<img width="1237" height="392" alt="image" src="https://github.com/user-attachments/assets/a676a2b0-6640-4672-920b-302630ee6a94" />
+
 ## 🎯 AI Concepts Demonstrated
 
 - Agentic AI
